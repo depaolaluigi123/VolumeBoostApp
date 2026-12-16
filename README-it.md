@@ -1,6 +1,25 @@
-# Volume Boost App
+<p align="center">
+  <img src="readme-images/icon.png" width="128" height="128" alt="Icona Volume Boost App">
+</p>
 
-App Android che amplifica il volume multimediale oltre il 100% utilizzando `LoudnessEnhancer`.
+<h1 align="center">Volume Boost App</h1>
+
+<p align="center">
+  App Android che amplifica il volume multimediale oltre il 100% utilizzando <code>LoudnessEnhancer</code>.
+</p>
+
+## Schermate
+
+<div align="center">
+
+| | |
+|---|---|
+| [<img src="readme-images/main.png" width="320" alt="Schermata principale">](readme-images/main.png) | [<img src="readme-images/boost-enabled.png" width="320" alt="Boost attivo">](readme-images/boost-enabled.png) |
+| Schermata principale (boost disattivato) | Boost attivo (+14 dB) |
+| [<img src="readme-images/settings.png" width="320" alt="Impostazioni">](readme-images/settings.png) | [<img src="readme-images/notification.png" width="320" alt="Notifica">](readme-images/notification.png) |
+| Impostazioni: tema, lingua, boost massimo, notifiche | Notifica con i controlli classici |
+
+</div>
 
 ## Come funziona l'amplificazione
 
